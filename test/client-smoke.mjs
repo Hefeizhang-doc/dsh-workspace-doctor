@@ -122,7 +122,7 @@ function loadClient(options = {}) {
 
   vm.runInThisContext(source, { filename: 'client.js' })
   assert.ok(moduleDefinition, 'client module should register with __ModuleLoader__')
-  assert.equal(moduleDefinition.id, '@local/dsh-workspace-doctor')
+  assert.equal(moduleDefinition.id, 'dsh-workspace-doctor')
 
   let mountedDialog = options.dialog ?? null
   const hookState = { index: 0, refs: [] }

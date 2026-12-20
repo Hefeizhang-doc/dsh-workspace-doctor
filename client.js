@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-workspace-doctor',
+  id: 'dsh-workspace-doctor',
   factory(require) {
     const React = require('react')
     const h = React.createElement

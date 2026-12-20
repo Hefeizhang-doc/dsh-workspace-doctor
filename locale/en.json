@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace doctor",
+    "description": "Reads local DSH workspaces and finds renamed or moved folders, paths deleted to the Recycle Bin, and broken paths. Open Workspace doctor from the sidebar to relink a workspace to its new location and continue using it, or remove only the broken DSH workspace record. Relinking keeps a compatibility directory link at the old path and re-homes sessions; keep that link. Cleanup never deletes real files, Recycle Bin contents, or session logs."
+  }
+}

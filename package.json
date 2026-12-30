@@ -1,6 +1,6 @@
 {
   "name": "dsh-workspace-doctor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "description": "Detects renamed, moved, missing, and recycled DSH workspace folders, then offers one-click relinking or record cleanup.",
   "license": "MIT",
@@ -35,10 +35,11 @@
     "assets/icon-180.png",
     "LICENSE",
     "README.md",
+    "CHANGELOG.md",
     "test"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.2",
+    "dsh": ">=0.3.0-rc.2 <0.5.0",
     "node": ">=20"
   },
   "dsh": {
